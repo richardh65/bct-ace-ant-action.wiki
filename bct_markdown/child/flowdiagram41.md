@@ -1,0 +1,20 @@
+# Flow details
+
+Diagram_Project/BTM/BTM_RETAIL_APP/Order_Item_Despatch_Flow.msgflow    
+
+![Summary](flowDiagram41.jpg)
+
+
+
+## Notes
+
+---
+
+## Statistics
+
+Total input messages: 0   
+Total CPU time: 0  
+Total elapsed time: 0  
+			
+---
+

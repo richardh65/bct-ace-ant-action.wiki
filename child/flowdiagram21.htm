@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<link rel="stylesheet" type="text/css" href="./js/easyui.css">
+<script src="./js/jquery.easyui.min.js"></script>
+
+
+
+<div class="easyui-tabs" style="width: 1210px; height: 810px;">
+	
+	<div title="Interactions and dependencies" style="padding:10px;">
+
+		<img class="panzoom" src="./child/flowDiagram21.svg" width="1200" height="800" />
+
+		<h3 align="centre">
+			<a href="./child/flowDiagram21.jpg" target="_blank">view as jpeg (opens in a new window)</a>
+		</h3>
+					
+		<h3 align="centre">
+			<a href="./child/flowDiagram21.png" target="_blank">view as png (opens in a new window)</a>
+		</h3>				
+
+	</div>
+	
+	
+	<div title="Nodes" style="padding:10px;">
+
+		<img class="panzoom" src="./child/messageflow21.svg" width="1500" height="800" />
+
+		<h3 align="centre">
+			<a href="./child/messageflow21.jpg" target="_blank">view as jpeg (opens in a new window)</a>
+		</h3>
+					
+		<h3 align="centre">
+			<a href="./child/messageflow21.png" target="_blank">view as png (opens in a new window)</a>
+		</h3>
+	</div>
+	
+	<div title="Interactive nodes" style="padding:10px;">
+	
+	<div id="childnetwork" style="width:1500px; height: 700px; margin:0px auto;"></div>
+	
+	<script type="text/javascript">
+
+		console.log("vis started 1 ===================");
+		// create an array with nodes
+		  var nodes = new vis.DataSet([		
+			{id: 'FCMComposite_1_1', label: 'SOAP Input Node', title:'SOAP Input' }
+,{id: 'FCMComposite_1_2', label: 'Route to Label Node', title:'Route To Label' }
+,{id: 'FCMComposite_1_3', label: 'SOAP Reply Node', title:'SOAP Reply' }
+,{id: 'FCMComposite_1_4', label: 'Unknown Node', title:'AggregationSOAPAsyncInputFailureHandler' }
+,{id: 'FCMComposite_1_5', label: 'Unknown Node', title:'AggregationSOAPAsyncInputHTTPTimeoutHandler' }
+,{id: 'FCMComposite_1_6', label: 'Unknown Node', title:'AggregationSOAPAsyncInputCatchHandler' }
+,{id: 'FCMComposite_1_7', label: 'Label Node', title:'getAggregatedResponseOperation' }
+,{id: 'FCMComposite_1_8', label: 'Unknown Node', title:'getAggregatedResponseOperation_Request_Response' }
+
+		  ]);
+		  
+	
+		  // create an array with edges
+		  var edges = new vis.DataSet([
+		  	{from: 'FCMComposite_1_1', to: 'FCMComposite_1_2', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_1', to: 'FCMComposite_1_4', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_4', to: 'FCMComposite_1_3', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_1', to: 'FCMComposite_1_5', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_5', to: 'FCMComposite_1_3', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_1', to: 'FCMComposite_1_6', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_6', to: 'FCMComposite_1_3', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_7', to: 'FCMComposite_1_8', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_8', to: 'FCMComposite_1_3', label: '', arrows:'to'  }
+
+		  ]);
+		  
+		  
+		  // create a network
+		  var container = document.getElementById('childnetwork');
+		  
+		  console.log("container=" + container);
+		  
+		  var data = {
+			nodes: nodes,
+			edges: edges
+		  };
+		  // var options = {};
+		  var options = {
+		  		interaction:{hover:true},
+	    		nodes: {shape: 'box'}
+	  	  };
+		  var network = new vis.Network(container, data, options);
+		  
+		  console.log("network done");
+		  
+		  network.on("stabilizationIterationsDone", function () {
+		  
+				console.log("stabilizationIterationsDone");
+		  
+				network.setOptions( { physics: false } );
+		  });
+		  
+		  network.on("showPopup", function (params) {
+		  
+				console.log("showPopup - nodeId=" + params.nodes);
+		  
+	        	// document.getElementById('eventSpan').innerHTML = '<h2>showPopup event: </h2>' + JSON.stringify(params, null, 4);
+	      });
+	      
+		  
+		  /*
+		  network.on("click", function (params) {
+	        	params.event = "[original event]";
+	
+				console.log("nodeId=" + params.nodes);
+				
+				if (params.nodes) {
+	        	
+		        	// document.getElementById('eventSpan').innerHTML = '<h2>Click event:</h2>' + JSON.stringify(params, null, 4);
+		        	console.log('click event, getNodeAt returns: ' + this.getNodeAt(params.pointer.DOM));
+		        	
+		        	if (this.getNodeAt(params.pointer.DOM)) {
+		        	
+			        	var idValue = params.nodes;											
+						var imagePageUrl = 'child/flowdiagram' + idValue + '.htm';
+									
+						console.log('v1.0.1 idValue=' + idValue + ' showing imagePageUrl=' + imagePageUrl);
+															
+						$('#element_to_pop_up').bPopup({
+							// content:'ajax',
+							contentContainer:'#element_to_pop_up',									
+							position: [150, 400],
+							follow: [false, false],							
+							loadUrl: imagePageUrl //Uses jQuery.load()
+						});
+						$('#element_to_pop_up').bPopup();
+					}
+				}
+	      });
+	      */  
+	  
+	</script>
+	
+	</div>
+	
+	<div title="Flow Notes" style="padding:10px;">
+		
+		<p><b>Description</b></p>
+		<p>			
+							This is an automatically generated message flow.
+Any changes you make may be overwritten without warning.
+<br/>				
+	  			  	</p>	
+	</div>
+	
+	<div title="Flow Statistics" style="padding:10px;">
+		
+		<p><b>Statistics</b></p>
+		<p>	
+			Total input messages: 0<br/>
+			Total CPU time: 0<br/>
+			Total elapsed time: 0<br/>
+			
+	  	</p>	
+	</div>
+</div>
+
+
+
+</body>
+</html>

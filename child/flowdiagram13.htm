@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<link rel="stylesheet" type="text/css" href="./js/easyui.css">
+<script src="./js/jquery.easyui.min.js"></script>
+
+
+
+<div class="easyui-tabs" style="width: 1210px; height: 810px;">
+	
+	<div title="Interactions and dependencies" style="padding:10px;">
+
+		<img class="panzoom" src="./child/flowDiagram13.svg" width="1200" height="800" />
+
+		<h3 align="centre">
+			<a href="./child/flowDiagram13.jpg" target="_blank">view as jpeg (opens in a new window)</a>
+		</h3>
+					
+		<h3 align="centre">
+			<a href="./child/flowDiagram13.png" target="_blank">view as png (opens in a new window)</a>
+		</h3>				
+
+	</div>
+	
+	
+	<div title="Nodes" style="padding:10px;">
+
+		<img class="panzoom" src="./child/messageflow13.svg" width="1500" height="800" />
+
+		<h3 align="centre">
+			<a href="./child/messageflow13.jpg" target="_blank">view as jpeg (opens in a new window)</a>
+		</h3>
+					
+		<h3 align="centre">
+			<a href="./child/messageflow13.png" target="_blank">view as png (opens in a new window)</a>
+		</h3>
+	</div>
+	
+	<div title="Interactive nodes" style="padding:10px;">
+	
+	<div id="childnetwork" style="width:1500px; height: 700px; margin:0px auto;"></div>
+	
+	<script type="text/javascript">
+
+		console.log("vis started 1 ===================");
+		// create an array with nodes
+		  var nodes = new vis.DataSet([		
+			{id: 'FCMComposite_1_5', label: 'Unknown Node', title:'JMS Output' }
+,{id: 'FCMComposite_1_14', label: 'SOAP Input Node', title:'SOAP Input' }
+,{id: 'FCMComposite_1_16', label: 'SOAP Reply Node', title:'SOAP Reply' }
+,{id: 'FCMComposite_1_8', label: 'Unknown Node', title:'FindInventory_SetFunctionName' }
+,{id: 'FCMComposite_1_10', label: 'JMS Client Node', title:'FindInventory<br/>XMLNSC' }
+,{id: 'FCMComposite_1_3', label: 'Unknown Node', title:'InventoryServices' }
+,{id: 'FCMComposite_1_6', label: 'MQ Get Node', title:'SSFSMediation_LocalStorage_D<br/>XMLNSC' }
+,{id: 'FCMComposite_1_18', label: 'MQ Output Node', title:'SSFSMediation_LocalStorage_D' }
+,{id: 'FCMComposite_1_1', label: 'Unknown Node', title:'ReserveAvailableInventory_SetFunctionName' }
+,{id: 'FCMComposite_1_2', label: 'Route Node', title:'ActionCodeFilter' }
+,{id: 'FCMComposite_1_17', label: 'XSL Node', title:'ProcessInventoryRequirementToReserveAvailableInventoryInput_Transformation<br/>XMLNSC' }
+,{id: 'FCMComposite_1_19', label: 'XSL Node', title:'ProcessInventoryRequirementToMultiApiInput_Transformation<br/>XMLNSC' }
+,{id: 'FCMComposite_1_21', label: 'Unknown Node', title:'MultiApi_SetFunctionName' }
+,{id: 'FCMComposite_1_25', label: 'JMS Client Node', title:'ReserveAvailableInventory<br/>XMLNSC' }
+,{id: 'FCMComposite_1_13', label: 'JMS Client Node', title:'MultiApi<br/>XMLNSC' }
+,{id: 'FCMComposite_1_22', label: 'XSL Node', title:'MultiApi_Transformation<br/>XMLNSC' }
+,{id: 'FCMComposite_1_11', label: 'XSL Node', title:'GetInventoryAvailabilityToFindInventoryInput_Transformation<br/>XMLNSC' }
+,{id: 'FCMComposite_1_23', label: 'XSL Node', title:'FindInventoryToShowInventoryAvailability_Transformation<br/>XMLNSC' }
+,{id: 'FCMComposite_1_24', label: 'XSL Node', title:'ReserveAvailableInventoryToAcknowledgeInventoryRequirement_Transformation<br/>XMLNSC' }
+,{id: 'FCMComposite_1_9', label: 'Trace Node', title:'TraceInput1' }
+,{id: 'FCMComposite_1_26', label: 'Trace Node', title:'Trace_GetInventoryAvailabilityToFindInventoryInput' }
+,{id: 'FCMComposite_1_28', label: 'Trace Node', title:'Trace_ProcessInventoryRequirementToReserveAvailableInventoryInput' }
+,{id: 'FCMComposite_1_29', label: 'Trace Node', title:'Trace_ProcessInventoryRequirementToMultiApiInput' }
+,{id: 'FCMComposite_1_15', label: 'Unknown Node', title:'JMS MQ Transform' }
+,{id: 'FCMComposite_1_31', label: 'Compute Node', title:'SetMQProperties' }
+,{id: 'FCMComposite_1_32', label: 'Compute Node', title:'SetSOAPReplyIdToJMSCorrelId' }
+,{id: 'FCMComposite_1_33', label: 'Compute Node', title:'SetJMSMsgIdToJMSCorrelId' }
+,{id: 'FCMComposite_1_34', label: 'Unknown Node', title:'JMS MQ Transform1' }
+,{id: 'FCMComposite_1_38', label: 'Unknown Node', title:'JMS Output1' }
+,{id: 'FCMComposite_1_39', label: 'Compute Node', title:'PutSOAPReplyId' }
+,{id: 'FCMComposite_1_40', label: 'Compute Node', title:'SetSOAPReplyIdToJMSCorrelId1' }
+,{id: 'FCMComposite_1_41', label: 'Compute Node', title:'SetExpressionToLocalEnviornment' }
+,{id: 'FCMComposite_1_4', label: 'Unknown Node', title:'JMS MQ Transform2' }
+,{id: 'FCMComposite_1_7', label: 'Compute Node', title:'SetJMSMsgIdToJMSCorrelId1' }
+
+		  ]);
+		  
+	
+		  // create an array with edges
+		  var edges = new vis.DataSet([
+		  	{from: 'FCMComposite_1_2', to: 'FCMComposite_1_1', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_2', to: 'FCMComposite_1_21', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_13', to: 'FCMComposite_1_22', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_25', to: 'FCMComposite_1_24', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_14', to: 'FCMComposite_1_9', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_5', to: 'FCMComposite_1_15', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_15', to: 'FCMComposite_1_31', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_31', to: 'FCMComposite_1_18', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_10', to: 'FCMComposite_1_33', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_33', to: 'FCMComposite_1_34', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_34', to: 'FCMComposite_1_6', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_6', to: 'FCMComposite_1_23', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_39', to: 'FCMComposite_1_16', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_9', to: 'FCMComposite_1_3', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_3', to: 'FCMComposite_1_8', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_3', to: 'FCMComposite_1_2', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_40', to: 'FCMComposite_1_38', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_41', to: 'FCMComposite_1_11', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_32', to: 'FCMComposite_1_5', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_4', to: 'FCMComposite_1_39', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_23', to: 'FCMComposite_1_39', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_24', to: 'FCMComposite_1_7', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_22', to: 'FCMComposite_1_7', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_7', to: 'FCMComposite_1_4', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_8', to: 'FCMComposite_1_41', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_26', to: 'FCMComposite_1_32', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_11', to: 'FCMComposite_1_26', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_1', to: 'FCMComposite_1_17', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_17', to: 'FCMComposite_1_28', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_28', to: 'FCMComposite_1_40', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_21', to: 'FCMComposite_1_19', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_19', to: 'FCMComposite_1_29', label: '', arrows:'to'  }
+,{from: 'FCMComposite_1_29', to: 'FCMComposite_1_40', label: '', arrows:'to'  }
+
+		  ]);
+		  
+		  
+		  // create a network
+		  var container = document.getElementById('childnetwork');
+		  
+		  console.log("container=" + container);
+		  
+		  var data = {
+			nodes: nodes,
+			edges: edges
+		  };
+		  // var options = {};
+		  var options = {
+		  		interaction:{hover:true},
+	    		nodes: {shape: 'box'}
+	  	  };
+		  var network = new vis.Network(container, data, options);
+		  
+		  console.log("network done");
+		  
+		  network.on("stabilizationIterationsDone", function () {
+		  
+				console.log("stabilizationIterationsDone");
+		  
+				network.setOptions( { physics: false } );
+		  });
+		  
+		  network.on("showPopup", function (params) {
+		  
+				console.log("showPopup - nodeId=" + params.nodes);
+		  
+	        	// document.getElementById('eventSpan').innerHTML = '<h2>showPopup event: </h2>' + JSON.stringify(params, null, 4);
+	      });
+	      
+		  
+		  /*
+		  network.on("click", function (params) {
+	        	params.event = "[original event]";
+	
+				console.log("nodeId=" + params.nodes);
+				
+				if (params.nodes) {
+	        	
+		        	// document.getElementById('eventSpan').innerHTML = '<h2>Click event:</h2>' + JSON.stringify(params, null, 4);
+		        	console.log('click event, getNodeAt returns: ' + this.getNodeAt(params.pointer.DOM));
+		        	
+		        	if (this.getNodeAt(params.pointer.DOM)) {
+		        	
+			        	var idValue = params.nodes;											
+						var imagePageUrl = 'child/flowdiagram' + idValue + '.htm';
+									
+						console.log('v1.0.1 idValue=' + idValue + ' showing imagePageUrl=' + imagePageUrl);
+															
+						$('#element_to_pop_up').bPopup({
+							// content:'ajax',
+							contentContainer:'#element_to_pop_up',									
+							position: [150, 400],
+							follow: [false, false],							
+							loadUrl: imagePageUrl //Uses jQuery.load()
+						});
+						$('#element_to_pop_up').bPopup();
+					}
+				}
+	      });
+	      */  
+	  
+	</script>
+	
+	</div>
+	
+	<div title="Flow Notes" style="padding:10px;">
+		
+		<p><b>Description</b></p>
+		<p>			
+							Extracts message body from the SOAP message<br/>				
+	  						Send the request with xml message to the queue which will then be picked up by the backend OMS (Sterling)<br/>				
+	  						Soap over http(s). Node created from wsdl file in the MessageSet project. Listen for request (see Http Transport tab).<br/>				
+	  						Add message selector (Application Properties Tab) which is used by the backend OMS (Sterling) to differentiate different request.<br/>				
+	  						Retreives message from queue. Message selector used to filter message<br/>				
+	  						Get Expression from the queue and put it in the Message<br/>				
+	  						Stores MQ message to local queue<br/>				
+	  						Add message selector (Application Properties Tab) which is used by the backend OMS (Sterling) to differentiate different request.<br/>				
+	  						Route message according to Action Code<br/>				
+	  						Add message selector (Application Properties Tab) which is used by the backend OMS (Sterling) to differentiate different request.<br/>				
+	  						Retreives message from queue. Message selector used to filter message<br/>				
+	  						Retreives message from queue. Message selector used to filter message<br/>				
+	  						Adds MQ headers<br/>				
+	  						Converts MsgId to the correct format<br/>				
+	  						Send the request with xml message to the queue which will then be picked up by the backend OMS (Sterling)<br/>				
+	  						Converts MsgId to the correct format<br/>				
+	  						This node extracts the body out of the SOAP request message. This was generated by a WSDL file drag and drop operation<br/>				
+	  			  	</p>	
+	</div>
+	
+	<div title="Flow Statistics" style="padding:10px;">
+		
+		<p><b>Statistics</b></p>
+		<p>	
+			Total input messages: 0<br/>
+			Total CPU time: 0<br/>
+			Total elapsed time: 0<br/>
+			
+	  	</p>	
+	</div>
+</div>
+
+
+
+</body>
+</html>
