@@ -2,7 +2,7 @@
 
 Diagram_Project/aggregation/AggregationMQBackend1/Backend1.msgflow    
 
-![Summary](flowDiagram22.svg)
+![Summary](flowdiagram22.svg)
 
 
 

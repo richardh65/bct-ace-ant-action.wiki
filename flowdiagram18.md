@@ -2,7 +2,7 @@
 
 Diagram_Project/kafka/KafkaProducerApplication/KafkaProducerFlow.msgflow    
 
-![Summary](flowDiagram18.svg)
+![Summary](flowdiagram18.svg)
 
 
 

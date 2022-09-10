@@ -2,7 +2,7 @@
 
 Diagram_Project/kafka/KafkaConsumerApplication/KafkaConsumerFlow.msgflow    
 
-![Summary](flowDiagram26.svg)
+![Summary](flowdiagram26.svg)
 
 
 

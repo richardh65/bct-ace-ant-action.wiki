@@ -2,7 +2,7 @@
 
 Diagram_Project/tempconverter/TemperatureConverter/gen/TemperatureConverter.msgflow    
 
-![Summary](flowDiagram45.svg)
+![Summary](flowdiagram45.svg)
 
 
 

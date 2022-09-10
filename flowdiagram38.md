@@ -2,7 +2,7 @@
 
 Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendAvailabilityChange.msgflow    
 
-![Summary](flowDiagram38.svg)
+![Summary](flowdiagram38.svg)
 
 
 

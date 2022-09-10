@@ -2,7 +2,7 @@
 
 Diagram_Project/LoopBack/Loopback_Cloudant.msgflow    
 
-![Summary](flowDiagram14.svg)
+![Summary](flowdiagram14.svg)
 
 
 

@@ -2,7 +2,7 @@
 
 Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendShipmentDetails.msgflow    
 
-![Summary](flowDiagram30.svg)
+![Summary](flowdiagram30.svg)
 
 
 

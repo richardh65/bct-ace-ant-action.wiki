@@ -2,7 +2,7 @@
 
 Diagram_Project/aggregation/AggregationMQ/AggregationMQ_FanIn.msgflow    
 
-![Summary](flowDiagram1.svg)
+![Summary](flowdiagram1.svg)
 
 
 

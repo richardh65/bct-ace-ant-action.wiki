@@ -2,7 +2,7 @@
 
 Diagram_Project/BTM/BTM_RETAIL_APP/Order_Item_Despatch_Flow.msgflow    
 
-![Summary](flowDiagram41.svg)
+![Summary](flowdiagram41.svg)
 
 
 

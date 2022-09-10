@@ -2,7 +2,7 @@
 
 Diagram_Project/WCToSSFSMediationModule/gen/InventoryServices_InventoryServicesFlow1.msgflow    
 
-![Summary](flowDiagram29.svg)
+![Summary](flowdiagram29.svg)
 
 
 

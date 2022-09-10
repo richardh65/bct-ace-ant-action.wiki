@@ -2,7 +2,7 @@
 
 Diagram_Project/soap/AggregationSOAPBackend2/gen/AggregationSOAPBackend2.msgflow    
 
-![Summary](flowDiagram37.svg)
+![Summary](flowdiagram37.svg)
 
 
 

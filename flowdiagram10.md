@@ -2,7 +2,7 @@
 
 Diagram_Project/splitting/LargeMessages/LargeMessages.msgflow    
 
-![Summary](flowDiagram10.svg)
+![Summary](flowdiagram10.svg)
 
 
 

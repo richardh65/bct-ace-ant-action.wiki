@@ -2,7 +2,7 @@
 
 Diagram_Project/jaxb/Transformation_JavaJAXB/Transformation_JavaJAXB.msgflow    
 
-![Summary](flowDiagram12.svg)
+![Summary](flowdiagram12.svg)
 
 
 

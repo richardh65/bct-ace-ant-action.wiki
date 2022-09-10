@@ -2,7 +2,7 @@
 
 Diagram_Project/WCToSSFSMediationModule/AuthCredentialSubFlow.msgflow    
 
-![Summary](flowDiagram6.svg)
+![Summary](flowdiagram6.svg)
 
 
 

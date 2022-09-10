@@ -2,7 +2,7 @@
 
 Diagram_Project/WCToSSFSMediationModule/OrderServices.msgflow    
 
-![Summary](flowDiagram8.svg)
+![Summary](flowdiagram8.svg)
 
 
 

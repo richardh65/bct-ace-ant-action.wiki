@@ -2,7 +2,7 @@
 
 Diagram_Project/WorkloadManagementApplication/WorkloadManagementFlow.msgflow    
 
-![Summary](flowDiagram42.svg)
+![Summary](flowdiagram42.svg)
 
 
 

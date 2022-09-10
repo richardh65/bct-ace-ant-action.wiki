@@ -2,7 +2,7 @@
 
 Diagram_Project/rest/RESTRequest_API/gen/RESTRequest_API.msgflow    
 
-![Summary](flowDiagram31.svg)
+![Summary](flowdiagram31.svg)
 
 
 
