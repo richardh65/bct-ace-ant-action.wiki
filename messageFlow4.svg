@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.2" name="topSVG" id="svgId" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1500 800" width="1500" height="800" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xmi="http://www.omg.org/XMI" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <marker id="markerArrow" refx="0" refy="0" style="overflow:visible" orient="auto">
+            <path d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z" transform="matrix(-1.1,0,0,-1.1,-1.1,0)"/>
+        </marker>
+    </defs>
+    <g transform="translate(0,0)">
+        <g>
+            <rect id="0" fill="#FFFFFF" stroke="black" x="10" y="10" width="1480" height="780" onmouseover="Highlight(evt);" onmouseout="Unhighlight(evt)" description="(na2)" tested="false" executionGroups=""/>
+        </g>
+          
+    
+    
+    
+    
+    
+      
+        <g transform="translate(1, 37)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				JMS Client Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SSFSAPIsExport</text>
+        </g>
+              
+        <g transform="translate(151, 151)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				XSL Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SendOrderDetailsToSyncOrder_Transformation</text>
+        </g>
+              
+        <g transform="translate(972, 53)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				Unknown Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SyncOrderRequest</text>
+        </g>
+              
+        <g transform="translate(1138, 86)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				Trace Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">ConfirmBODTrace</text>
+        </g>
+              
+        <g transform="translate(1105, 5)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				Throw Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SyncOrderCallFailed</text>
+        </g>
+              
+        <g transform="translate(752, 52)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				Compute Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SetSOAPHeader</text>
+        </g>
+              
+        <g transform="translate(415, 13)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				Unknown Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">AuthCredentialSubFlow</text>
+        </g>
+              
+        <g>
+            <line x1="111" y1="62" x2="151" y2="176" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+        </g>
+              
+        <g>
+            <line x1="1082" y1="78" x2="1105" y2="30" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+        </g>
+              
+        <g>
+            <line x1="1082" y1="78" x2="1138" y2="111" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+        </g>
+              
+        <g>
+            <line x1="862" y1="77" x2="972" y2="78" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+        </g>
+              
+        <g>
+            <line x1="261" y1="176" x2="415" y2="38" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+        </g>
+              
+        <g>
+            <line x1="525" y1="38" x2="752" y2="77" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+        </g>
+            
+    
+    
+  
+
+        <borderRect reference="../g/g/rect"/>
+    </g>
+</svg>
