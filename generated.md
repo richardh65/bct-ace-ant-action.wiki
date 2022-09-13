@@ -151,83 +151,22 @@
 
 | Group | Property | DefaultValue | Flow |		
 | ----------- | ----------- | ----------- | ----------- |
-|  | wcpassword | wcsadm1n | [Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendShipmentDetails.msgflow](flowDiagram30) | 	
-|  | wcpassword | wcsadm1n | [Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendAvailabilityChange.msgflow](flowDiagram38) | 	
-|  | wcpassword | wcsadm1n | [Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendOrderDetails.msgflow](flowDiagram4) | 	
-|  | wcusername | wcsadmin | [Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendShipmentDetails.msgflow](flowDiagram30) | 	
-| Group.Auth | wcpassword | wcsadm1n | [Diagram_Project/WCToSSFSMediationModule/AuthCredentialSubFlow.msgflow](flowDiagram6) | 	
-|  | wcusername | wcsadmin | [Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendAvailabilityChange.msgflow](flowDiagram38) | 	
-| Group.Auth | wcusername | wcsadmin | [Diagram_Project/WCToSSFSMediationModule/AuthCredentialSubFlow.msgflow](flowDiagram6) | 	
-| Group.Basic | LookupTable_MapName | CountyAbbrNames | [Diagram_Project/mapping/LookupTable_UsingMappingGlobalCache/LookupCountyFullName.msgflow](flowDiagram47) | 	
 |  | wcusername | wcsadmin | [Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendOrderDetails.msgflow](flowDiagram4) | 	
+|  | wcpassword | wcsadm1n | [Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendShipmentDetails.msgflow](flowDiagram30) | 	
+| Group.Basic | LookupTable_MapName | CountyAbbrNames | [Diagram_Project/mapping/LookupTable_UsingMappingGlobalCache/LookupCountyFullName.msgflow](flowDiagram47) | 	
+|  | wcpassword | wcsadm1n | [Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendOrderDetails.msgflow](flowDiagram4) | 	
+| Group.Auth | wcusername | wcsadmin | [Diagram_Project/WCToSSFSMediationModule/AuthCredentialSubFlow.msgflow](flowDiagram6) | 	
+|  | wcpassword | wcsadm1n | [Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendAvailabilityChange.msgflow](flowDiagram38) | 	
+|  | wcusername | wcsadmin | [Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendAvailabilityChange.msgflow](flowDiagram38) | 	
+| Group.Auth | wcpassword | wcsadm1n | [Diagram_Project/WCToSSFSMediationModule/AuthCredentialSubFlow.msgflow](flowDiagram6) | 	
+|  | wcusername | wcsadmin | [Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendShipmentDetails.msgflow](flowDiagram30) | 	
 				
 ---				
 ## All ESQL Methods
 
 | Method | Parameters | File |		
 | ----------- | ----------- | ----------- |
-| Main |  | Diagram_Project/WCToSSFSMediationModule/InventoryServices.esql |		
-| CopyEntireMessage |  | Diagram_Project/WCToSSFSMediationModule/InventoryServices.esql |		
-| Main |  | Diagram_Project/WCToSSFSMediationModule/InventoryServices.esql |		
-| Main |  | Diagram_Project/BTM/BTM_RETAIL_APP/Main_Process_Order_Flow_ProcessOrder.esql |		
-| CopyMessageHeaders |  | Diagram_Project/BTM/BTM_RETAIL_APP/Main_Process_Order_Flow_ProcessOrder.esql |		
-| CopyEntireMessage |  | Diagram_Project/BTM/BTM_RETAIL_APP/Main_Process_Order_Flow_ProcessOrder.esql |		
-| Main |  | Diagram_Project/http/sample1.esql |		
-| Main |  | Diagram_Project/http/sample1.esql |		
-| Main |  | Diagram_Project/http/sample1.esql |		
-| Main |  | Diagram_Project/http/sample1.esql |		
-| Main |  | Diagram_Project/http/sample1.esql |		
-| Other3 |  | Diagram_Project/http/sample1.esql |		
-| overrideDefaultSOAPRequestURL | IN LocalEnvironment REFERENCE, IN newUrl char | Diagram_Project/http/sample1.esql |		
-| Main |  | Diagram_Project/http/sample1.esql |		
-| Main |  | Diagram_Project/http/sample1.esql |		
-| CopyMessageHeaders |  | Diagram_Project/http/sample1.esql |		
-| CopyEntireMessage |  | Diagram_Project/http/sample1.esql |		
-| Main |  | Diagram_Project/http/sample1.esql |		
-| Main |  | Diagram_Project/http/sample1.esql |		
-| CopyEntireMessage |  | Diagram_Project/http/sample1.esql |		
-| Main |  | Diagram_Project/http/sample1.esql |		
-| Main |  | Diagram_Project/sequence1/Sequence/Sequence_Compute.esql |		
-| CopyMessageHeaders |  | Diagram_Project/sequence1/Sequence/Sequence_Compute.esql |		
-| CopyEntireMessage |  | Diagram_Project/sequence1/Sequence/Sequence_Compute.esql |		
-| Main |  | Diagram_Project/WCToSSFSMediationModule/SSFSAPIsUtil.esql |		
-| CopyEntireMessage |  | Diagram_Project/WCToSSFSMediationModule/SSFSAPIsUtil.esql |		
-| Main |  | Diagram_Project/WCToSSFSMediationModule/SSFSAPIsUtil.esql |		
-| CopyMessageHeaders |  | Diagram_Project/WCToSSFSMediationModule/SSFSAPIsUtil.esql |		
-| CopyEntireMessage |  | Diagram_Project/WCToSSFSMediationModule/SSFSAPIsUtil.esql |		
-| Main |  | Diagram_Project/WCToSSFSMediationModule/SSFSAPIsUtil.esql |		
-| CopyEntireMessage |  | Diagram_Project/WCToSSFSMediationModule/SSFSAPIsUtil.esql |		
-| Main |  | Diagram_Project/BTM/BTM_RETAIL_APP/Order_Item_Response_Flow_Compute.esql |		
-| CopyMessageHeaders |  | Diagram_Project/BTM/BTM_RETAIL_APP/Order_Item_Response_Flow_Compute.esql |		
-| CopyEntireMessage |  | Diagram_Project/BTM/BTM_RETAIL_APP/Order_Item_Response_Flow_Compute.esql |		
-| Main |  | Diagram_Project/transformesql/Transformation_ESQL/Transformation_Compute.esql |		
-| CopyMessageHeaders |  | Diagram_Project/transformesql/Transformation_ESQL/Transformation_Compute.esql |		
-| CopyEntireMessage |  | Diagram_Project/transformesql/Transformation_ESQL/Transformation_Compute.esql |		
-| Main |  | Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendShipmentDetails.esql |		
-| CopyMessageHeaders |  | Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendShipmentDetails.esql |		
-| CopyEntireMessage |  | Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendShipmentDetails.esql |		
-| Main |  | Diagram_Project/BTM/BTM_RETAIL_APP/Order_Item_Despatch_Flow_Compute.esql |		
-| CopyMessageHeaders |  | Diagram_Project/BTM/BTM_RETAIL_APP/Order_Item_Despatch_Flow_Compute.esql |		
-| CopyEntireMessage |  | Diagram_Project/BTM/BTM_RETAIL_APP/Order_Item_Despatch_Flow_Compute.esql |		
-| Main |  | Diagram_Project/WCToSSFSMediationModule/AuthCredentialSubFlow.esql |		
-| CopyMessageHeaders |  | Diagram_Project/WCToSSFSMediationModule/AuthCredentialSubFlow.esql |		
-| CopyEntireMessage |  | Diagram_Project/WCToSSFSMediationModule/AuthCredentialSubFlow.esql |		
-| Main |  | Diagram_Project/soap2/AggregationCallableAsync/getAggregatedResponse_Compute.esql |		
-| Main |  | Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport.esql |		
-| CopyMessageHeaders |  | Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport.esql |		
-| CopyEntireMessage |  | Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport.esql |		
-| Main |  | Diagram_Project/aggregation/AggregationMQ/AggregationMQ_FanIn_Compute.esql |		
-| Main |  | Diagram_Project/soap/AggregationSOAPAsync/gen/getAggregatedResponseOperation_Request_Response_Compute.esql |		
-| Main |  | Diagram_Project/BTM/BTM_RETAIL_APP/Main_Process_Order_Flow_Filter.esql |		
-| Main |  | Diagram_Project/WorkloadManagementApplication/WorkloadManagementFlow_SayHello.esql |		
-| CopyMessageHeaders |  | Diagram_Project/WorkloadManagementApplication/WorkloadManagementFlow_SayHello.esql |		
-| CopyEntireMessage |  | Diagram_Project/WorkloadManagementApplication/WorkloadManagementFlow_SayHello.esql |		
-| Main |  | Diagram_Project/BTM/BTM_RETAIL_APP/Send_In_Business_Messages_Compute.esql |		
-| CopyMessageHeaders |  | Diagram_Project/BTM/BTM_RETAIL_APP/Send_In_Business_Messages_Compute.esql |		
-| CopyEntireMessage |  | Diagram_Project/BTM/BTM_RETAIL_APP/Send_In_Business_Messages_Compute.esql |		
-| Main |  | Diagram_Project/BTM/BTM_RETAIL_APP/Order_Item_Request_Flow_Compute.esql |		
-| CopyMessageHeaders |  | Diagram_Project/BTM/BTM_RETAIL_APP/Order_Item_Request_Flow_Compute.esql |		
-| CopyEntireMessage |  | Diagram_Project/BTM/BTM_RETAIL_APP/Order_Item_Request_Flow_Compute.esql |		
+| [Other](esqlcode11) |  | Diagram_Project/http/sample1.esql |		
 			
 			
 ---						
