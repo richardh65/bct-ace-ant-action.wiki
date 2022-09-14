@@ -1,12 +1,15 @@
 # Flow details
 
-Diagram_Project/ret2/RESTAsyncRequest_Client/RESTAsyncRequest.msgflow    
+Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendAvailabilityChange.msgflow    
 
 ![Summary](flowdiagram39.svg)
 
 
 
 ## Notes
+Retreives message from queue. Message selector used to filter message 				
+option 1, 2 goes to WC directly. Option 3 will output a CSV 				
+Send soap request ove http(s) to WC 				
 
 ---
 

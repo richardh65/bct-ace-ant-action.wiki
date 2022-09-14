@@ -1,13 +1,12 @@
 # Flow details
 
-Diagram_Project/WCToSSFSMediationModule/SSFSAPIsExport_sendOrderDetails.msgflow    
+Diagram_Project/rest/RESTRequest_Client/RESTRequest_Client.msgflow    
 
 ![Summary](flowdiagram4.svg)
 
 
 
 ## Notes
-Send soap request ove http(s) to WC 				
 
 ---
 

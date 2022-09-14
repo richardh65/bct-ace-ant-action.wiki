@@ -17,44 +17,132 @@
     
     
       
-        <g transform="translate(52, 18)">
+        <g transform="translate(-3, 238)">
             <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
             <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				SOAP Input Node
+				JMS Client Node
 			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">HTTP Input</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SSFSAPIsExport</text>
         </g>
               
-        <g transform="translate(199, 14)">
+        <g transform="translate(167, 247)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				Route Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">MonitorOptionFilter</text>
+        </g>
+              
+        <g transform="translate(17, 69)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				XSL Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SendAvailabilityChangeToSyncInventoryAvailability_Transformation</text>
+        </g>
+              
+        <g transform="translate(159, 434)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				XSL Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SendAvailabilityChangeToInventoryAvailabilityCSV_Transformation</text>
+        </g>
+              
+        <g transform="translate(903, 70)">
             <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
             <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
 				Unknown Node
 			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">getUserNumber Async Request</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SyncInventoryAvailability</text>
         </g>
               
-        <g transform="translate(33, 160)">
+        <g transform="translate(1080, 166)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				Trace Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">ConfirmBODTrace</text>
+        </g>
+              
+        <g transform="translate(1064, 31)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				Throw Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SyncInventoryAvailabilityCallFailed</text>
+        </g>
+              
+        <g transform="translate(749, 18)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				Compute Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">setSOAPHeader</text>
+        </g>
+              
+        <g transform="translate(788, 410)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				XSL Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">XML2CSV_Transformation</text>
+        </g>
+              
+        <g transform="translate(1094, 438)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				Java Compute Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">CSVFileOut</text>
+        </g>
+              
+        <g transform="translate(432, 18)">
             <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
             <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
 				Unknown Node
 			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">getUserNumber Async Response</text>
-        </g>
-              
-        <g transform="translate(572, 156)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				SOAP Reply Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">HTTP Reply</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">AuthCredentialSubFlow</text>
         </g>
               
         <g>
-            <line x1="162" y1="43" x2="199" y2="39" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+            <line x1="107" y1="263" x2="167" y2="272" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
         </g>
               
         <g>
-            <line x1="143" y1="185" x2="572" y2="181" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+            <line x1="277" y1="272" x2="17" y2="94" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+        </g>
+              
+        <g>
+            <line x1="277" y1="272" x2="159" y2="459" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+        </g>
+              
+        <g>
+            <line x1="1013" y1="95" x2="1080" y2="191" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+        </g>
+              
+        <g>
+            <line x1="1013" y1="95" x2="1064" y2="56" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+        </g>
+              
+        <g>
+            <line x1="859" y1="43" x2="903" y2="95" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+        </g>
+              
+        <g>
+            <line x1="269" y1="459" x2="788" y2="435" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+        </g>
+              
+        <g>
+            <line x1="898" y1="435" x2="1094" y2="463" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+        </g>
+              
+        <g>
+            <line x1="127" y1="94" x2="432" y2="43" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+        </g>
+              
+        <g>
+            <line x1="542" y1="43" x2="749" y2="43" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
         </g>
             
     

@@ -1,6 +1,6 @@
 # Flow details
 
-Diagram_Project/BTM/BTM_RETAIL_APP/Order_Item_Despatch_Flow.msgflow    
+Diagram_Project/WorkloadManagementApplication/WorkloadManagementFlow.msgflow    
 
 ![Summary](flowdiagram41.svg)
 

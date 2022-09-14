@@ -17,198 +17,87 @@
     
     
       
-        <g transform="translate(10, 10)">
+        <g transform="translate(1, 37)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				JMS Client Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SSFSAPIsExport</text>
+        </g>
+              
+        <g transform="translate(151, 151)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				XSL Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SendOrderDetailsToSyncOrder_Transformation</text>
+        </g>
+              
+        <g transform="translate(972, 53)">
             <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
             <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
 				Unknown Node
 			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40"/>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SyncOrderRequest</text>
         </g>
               
-        <g transform="translate(170, 10)">
+        <g transform="translate(1138, 86)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				Trace Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">ConfirmBODTrace</text>
+        </g>
+              
+        <g transform="translate(1105, 5)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				Throw Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SyncOrderCallFailed</text>
+        </g>
+              
+        <g transform="translate(752, 52)">
+            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
+            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
+				Compute Node
+			</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SetSOAPHeader</text>
+        </g>
+              
+        <g transform="translate(415, 13)">
             <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
             <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
 				Unknown Node
 			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">Extract</text>
-        </g>
-              
-        <g transform="translate(570, 10)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Unknown Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40"/>
-        </g>
-              
-        <g transform="translate(170, 190)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Label Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">ws_GetOrder</text>
-        </g>
-              
-        <g transform="translate(570, 190)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Unknown Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">GetOrder</text>
-        </g>
-              
-        <g transform="translate(170, 250)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Label Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">ws_ProcessOrder</text>
-        </g>
-              
-        <g transform="translate(570, 250)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Unknown Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">ProcessOrder</text>
-        </g>
-              
-        <g transform="translate(170, 410)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Label Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">ws_ChangeOrder</text>
-        </g>
-              
-        <g transform="translate(570, 410)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Unknown Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">ChangeOrder</text>
-        </g>
-              
-        <g transform="translate(170, 570)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Label Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">ws_SyncOrder</text>
-        </g>
-              
-        <g transform="translate(570, 570)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Unknown Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SyncOrder</text>
-        </g>
-              
-        <g transform="translate(170, 630)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Label Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">ws_GetQuote</text>
-        </g>
-              
-        <g transform="translate(570, 630)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Unknown Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">GetQuote</text>
-        </g>
-              
-        <g transform="translate(170, 740)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Label Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">ws_ProcessQuote</text>
-        </g>
-              
-        <g transform="translate(570, 740)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Unknown Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">ProcessQuote</text>
-        </g>
-              
-        <g transform="translate(170, 800)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Label Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">ws_ChangeQuote</text>
-        </g>
-              
-        <g transform="translate(570, 800)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Unknown Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">ChangeQuote</text>
-        </g>
-              
-        <g transform="translate(170, 960)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Label Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">ws_SyncQuote</text>
-        </g>
-              
-        <g transform="translate(570, 960)">
-            <rect x="10" y="10" width="110" height="50" fill="#FFFFFF" stroke="black"/>
-            <text fill="blue" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="30">
-				Unknown Node
-			</text>
-            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">SyncQuote</text>
+            <text fill="#000000" stroke="none" font-family="Arial" font-size="10px" font-style="normal" font-weight="normal" text-decoration="none" x="15" y="40">AuthCredentialSubFlow</text>
         </g>
               
         <g>
-            <line x1="120" y1="35" x2="170" y2="35" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+            <line x1="111" y1="62" x2="151" y2="176" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
         </g>
               
         <g>
-            <line x1="280" y1="35" x2="570" y2="35" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+            <line x1="1082" y1="78" x2="1105" y2="30" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
         </g>
               
         <g>
-            <line x1="280" y1="215" x2="570" y2="215" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+            <line x1="1082" y1="78" x2="1138" y2="111" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
         </g>
               
         <g>
-            <line x1="280" y1="275" x2="570" y2="275" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+            <line x1="862" y1="77" x2="972" y2="78" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
         </g>
               
         <g>
-            <line x1="280" y1="435" x2="570" y2="435" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+            <line x1="261" y1="176" x2="415" y2="38" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
         </g>
               
         <g>
-            <line x1="280" y1="595" x2="570" y2="595" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
-        </g>
-              
-        <g>
-            <line x1="280" y1="655" x2="570" y2="655" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
-        </g>
-              
-        <g>
-            <line x1="280" y1="765" x2="570" y2="765" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
-        </g>
-              
-        <g>
-            <line x1="280" y1="825" x2="570" y2="825" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
-        </g>
-              
-        <g>
-            <line x1="280" y1="985" x2="570" y2="985" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
+            <line x1="525" y1="38" x2="752" y2="77" lineId="lineId" fill="none" stroke-width="1" pointer-events="none" marker-end="url(#markerArrow)" stroke="black"/>
         </g>
             
+    
     
   
 
